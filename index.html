@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Web制作・WordPress・フロントエンド開発を行うプログラマーのポートフォリオサイト">
+  <title>CH!KA — Web Programmer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Shippori+Mincho:wght@400;600&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <a href="#home" class="header__logo">CH!KA</a>
+    <button class="header__toggle" type="button" aria-label="メニューを開く" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="header__nav">
+      <a href="#home">HOME</a>
+      <a href="#works">WORKS</a>
+      <a href="#profile">PROFILE</a>
+      <a href="#topics">TOPICS</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero__visual">
+        <svg class="hero__illustration" viewBox="0 0 400 480" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="90" y="120" width="220" height="140" rx="16" stroke="#faf7f2" stroke-width="3" fill="none"/>
+          <path d="M120 155H280" stroke="#faf7f2" stroke-width="3" stroke-linecap="round"/>
+          <path d="M120 190H210" stroke="#faf7f2" stroke-width="3" stroke-linecap="round"/>
+          <path d="M120 225H250" stroke="#faf7f2" stroke-width="3" stroke-linecap="round"/>
+          <path d="M145 300H255L275 360H125L145 300Z" stroke="#faf7f2" stroke-width="3" fill="none"/>
+          <path d="M150 360H250" stroke="#faf7f2" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="110" cy="80" r="4" fill="#c4a4a0" opacity="0.6"/>
+          <circle cx="315" cy="110" r="3" fill="#9aab96" opacity="0.6"/>
+          <circle cx="300" cy="330" r="3" fill="#c4a4a0" opacity="0.5"/>
+        </svg>
+      </div>
+      <div class="hero__content">
+        <p class="hero__tagline">WEB PROGRAMMER &amp; FRONTEND DEVELOPER</p>
+        <h1 class="hero__title">CH!<span>KA</span></h1>
+        <p class="hero__subtitle">
+          コードで、想いを形に。<br>
+          使いやすく、伝わるWebサイトを。
+        </p>
+        <a href="#profile" class="hero__scroll" aria-label="スクロールして詳細を見る">
+          <span class="hero__scroll-text">SCROLL</span>
+          <span class="hero__scroll-icon">
+            <svg viewBox="0 0 10 10"><polygon points="5,8 1,3 9,3"/></svg>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section about fade-in" id="profile">
+      <div class="section__inner">
+        <p class="section__label">PROFILE</p>
+        <h2 class="section__title">はじめまして</h2>
+        <div class="about__grid">
+          <div class="about__photo">
+            <div class="about__photo-inner">
+              <img src="images/profile.png" alt="CH!KAのプロフィール写真" width="480" height="480" loading="lazy">
+            </div>
+          </div>
+          <div class="about__text">
+            <p>
+              HTML / CSS / JavaScript / WordPress を中心に、<br>
+              見やすく、使いやすいWebサイト制作を行っています。
+            </p>
+            <p>
+              現在は模写コーディングやWordPressテーマ制作を通して、
+              実務に近い形でスキルを磨いています。
+              デザインを正しく再現するだけでなく、
+              更新しやすく、見た人に伝わるサイト作りを大切にしています。
+            </p>
+            <ul class="about__tags">
+              <li>HTML / CSS</li>
+              <li>JavaScript</li>
+              <li>WordPress</li>
+              <li>レスポンシブ対応</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section works fade-in" id="works">
+      <div class="section__inner">
+        <p class="section__label">WORKS</p>
+        <h2 class="section__title">制作実績</h2>
+        <div class="works__grid">
+          <article class="works__item">
+            <div class="works__thumb works__thumb--1"></div>
+            <div class="works__info">
+              <p class="works__category">CODING</p>
+              <h3 class="works__name">LP模写コーディング</h3>
+            </div>
+          </article>
+          <article class="works__item">
+            <div class="works__thumb works__thumb--2"></div>
+            <div class="works__info">
+              <p class="works__category">WORDPRESS</p>
+              <h3 class="works__name">WordPressテーマ制作</h3>
+            </div>
+          </article>
+          <article class="works__item">
+            <div class="works__thumb works__thumb--3"></div>
+            <div class="works__info">
+              <p class="works__category">APP</p>
+              <h3 class="works__name">ToDoアプリ制作</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section topics fade-in" id="topics">
+      <div class="section__inner">
+        <p class="section__label">TOPICS</p>
+        <h2 class="section__title">学習記録</h2>
+        <ul class="topics__list">
+          <li class="topics__item">
+            <time class="topics__date" datetime="2026-05-01">2026.05.01</time>
+            <p class="topics__title">WordPressテーマ制作を学習しました</p>
+          </li>
+          <li class="topics__item">
+            <time class="topics__date" datetime="2026-04-15">2026.04.15</time>
+            <p class="topics__title">LP模写コーディングを行いました</p>
+          </li>
+          <li class="topics__item">
+            <time class="topics__date" datetime="2026-03-20">2026.03.20</time>
+            <p class="topics__title">簡単なToDoアプリを制作しました</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section contact fade-in" id="contact">
+      <div class="section__inner">
+        <p class="section__label">CONTACT</p>
+        <h2 class="section__title">制作のご相談</h2>
+        <p class="contact__lead">
+          LP制作、Webサイト制作、<br>
+          WordPress化のご相談など、お気軽にどうぞ。
+        </p>
+        <a href="mailto:hello@example.com" class="contact__btn">
+          メッセージを送る
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <div class="contact__sns">
+          <a href="#">Instagram</a>
+          <a href="#">X</a>
+          <a href="#">note</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>&copy; 2026 CH!KA. All rights reserved.</small>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
