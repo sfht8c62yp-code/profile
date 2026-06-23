@@ -154,7 +154,7 @@ ul {
   justify-content: center;
   align-items: center;
   padding: clamp(32px, 5vw, 48px);
-  background: var(--color-bg-dark);
+  background:transparent;
   border-radius: 8px;
   min-height: min(70vh, 520px);
 }
