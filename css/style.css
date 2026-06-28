@@ -415,9 +415,10 @@ ul {
    Contact
    ======================================== */
 .contact {
-  background: var(--color-bg-dark);
-  color: var(--color-bg);
+  background: var(--color-bg);
+  color: var(--color-text);
   text-align: center;
+  border-top: 1px solid rgba(154, 171, 150, 0.15);
 }
 
 .contact .section__label {
@@ -425,14 +426,14 @@ ul {
 }
 
 .contact .section__title {
-  color: var(--color-white);
+  color: var(--color-text);
 }
 
 .contact__lead {
   font-family: var(--font-serif);
   font-size: clamp(15px, 2vw, 17px);
   line-height: 2;
-  color: rgba(250, 247, 242, 0.75);
+  color: var(--color-text-light);
   margin-bottom: 48px;
 }
 
@@ -443,8 +444,8 @@ ul {
   padding: 18px 40px;
   font-size: 14px;
   letter-spacing: 0.1em;
-  color: var(--color-bg-dark);
-  background: var(--color-bg);
+  color: var(--color-white);
+  background: var(--color-accent-warm);
   border-radius: 2px;
   transition: background 0.3s var(--ease), transform 0.3s var(--ease);
 }
@@ -455,7 +456,7 @@ ul {
 }
 
 .contact__btn:hover {
-  background: var(--color-white);
+  background: var(--color-accent);
   transform: translateY(-2px);
 }
 
@@ -469,12 +470,12 @@ ul {
 .contact__sns a {
   font-size: 12px;
   letter-spacing: 0.15em;
-  color: rgba(250, 247, 242, 0.5);
+  color: var(--color-text-light);
   transition: color 0.25s var(--ease);
 }
 
 .contact__sns a:hover {
-  color: var(--color-bg);
+  color: var(--color-accent-warm);
 }
 
 /* ========================================
@@ -483,14 +484,14 @@ ul {
 .footer {
   padding: 32px;
   text-align: center;
-  background: var(--color-bg-dark);
-  border-top: 1px solid rgba(250, 247, 242, 0.08);
+  background: var(--color-bg);
+  border-top: 1px solid rgba(61, 56, 53, 0.08);
 }
 
 .footer small {
   font-size: 11px;
   letter-spacing: 0.1em;
-  color: rgba(250, 247, 242, 0.35);
+  color: var(--color-text-light);
 }
 
 /* ========================================
